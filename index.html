@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./css/styles.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <section>
+      <h1>Enciptador de texto</h1>
+      <textarea></textarea>
+      <div class="button_functions">
+        <button disabled>Encriptar</button>
+        <button disabled>Desencriptar</button>
+        <button disabled>Limpiar</button>
+      </div>
+      <p></p>
+      <form>
+        <label for="tel">Número de WhatsApp con indicativo del país</label>
+        <div class="whatsapp_section">
+          <input name="tel" type="tel" placeholder="+34 638927596" />
+          <button disabled>Enviar a WhatsApp</button>
+        </div>
+      </form>
+    </section>
+    <script src="./js/index.js" type="module"></script>
+  </body>
+</html>
