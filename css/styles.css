@@ -7,6 +7,7 @@ body {
   background: #fecdd3;
   color: #881337;
   font-family: "Oswald", sans-serif;
+  font-size: 14px;
 }
 button {
   border: none;
@@ -41,7 +42,7 @@ textarea {
 .whatsapp_section button:enabled {
   background-color: #4c0519;
 }
-p {
+.text_container {
   background-color: beige;
   color: #4c0519;
   height: 80px;
@@ -51,6 +52,18 @@ p {
   overflow-wrap: anywhere;
   overflow-x: hidden;
   margin: auto;
+  text-align: start;
+  position: relative;
+}
+span {
+  cursor: pointer
+}
+.span_container {
+  text-align: end;
+  font-size: 0.8em;
+  color:#4c0519b4;
+  position: absolute;
+  right: 2%;
 }
 input {
   font-family: "Manrope", sans-serif;

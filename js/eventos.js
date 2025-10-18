@@ -1,6 +1,7 @@
 import { toggleButton } from "./utils/togglebutton.js";
 import { encriptar, desencriptar, enviarMensaje } from "./funciones.js";
-export function eventHandlers(input, textArea, botones, parrafo) {
+import { copyText } from "./utils/copytext.js";
+export function eventHandlers(input, textArea, botones, parrafo, span, copy, spanContainer) {
   //ponemos todos los eventos en una funcion general y damos permiso de exportar
   let phone = "";
   let texto = "";
@@ -10,7 +11,20 @@ export function eventHandlers(input, textArea, botones, parrafo) {
     phone = input.value;
     toggleButton("WhatsApp", phone, botones);
   });
-
+  spanContainer.addEventListener("click", () => {
+    const result = copyText(copy, texto, span);
+    if (result) {
+      copy.className="fa-solid fa-check";
+      span.textContent = "Copiado";
+      setTimeout(() => {
+        copy.className = "fa-regular fa-copy";
+        span.textContent = "Copiar";
+      }, 3000);
+    } else {
+      copy.className = "fa-solid fa-xmark";
+      span.textContent = resultado;
+    }
+  });
   botones.forEach((boton) => {
     boton.addEventListener("click", () => {
       //agregamos el evento click

@@ -10,9 +10,22 @@
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Oswald:wght@200..700&display=swap"
       rel="stylesheet"
     />
-    <link href="./css/styles.css" rel="stylesheet"/>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="./css/styles.css" rel="stylesheet" />
   </head>
   <body>
+    <header>
+      <nav>
+        <a href="#">Inicio</a>
+        <a href="pages/contacts.html">Contactos</a>
+      </nav>
+    </header>
     <section>
       <h1>Enciptador de texto</h1>
       <textarea></textarea>
@@ -21,7 +34,13 @@
         <button disabled>Desencriptar</button>
         <button disabled>Limpiar</button>
       </div>
-      <p></p>
+      <div class="text_container">
+        <span class="span_container">
+          <i class="fa-regular fa-copy"></i> 
+          <span>Copiar</span>
+        </span>
+        <p></p>
+      </div>
       <form>
         <label for="tel">Número de WhatsApp con indicativo del país</label>
         <div class="whatsapp_section">
@@ -30,6 +49,7 @@
         </div>
       </form>
     </section>
+    <i class="fa-solid fa-camera"></i>
     <script src="./js/index.js" type="module"></script>
   </body>
 </html>
